@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Teja Raghava Rayidi 👋
+# Hi, I'm Teja R 👋
 
 ### Software Engineer · Backend Engineering · Data Platforms · Applied AI
 
